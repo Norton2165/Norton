@@ -14,7 +14,7 @@ Availability: Monday–Friday, 9:00 AM–6:00 PM ET
 Transaction Details
 Payment Method :- PayPal
 Description Quantity Amount (USD)
-Total Paid: $348.37 USD
+Total Paid: $445.99 USD
 Should you require any clarification regarding this record, reach out to our Client Support team at your earliest convenience:
 **********************************************************
 CLIENT ASSISTANCE DESK
